@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="../index.html"
+          ><img src="../img/logo1.png" alt="imagen de logo"
+        /></a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./carrito.html"><img class="img-carrito" src= "../img/carrito.png" alt="img-carrito"  height="50"><span id="contador-carrito">0</span>
+          </a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="títutlo-contacto test-secundario">Contáctenos</h1>
+
+      <form
+        calss="form-contacto"
+        action="https://formspree.io/f/mdablnly"
+        method="POST"
+      >
+        <div class="grupo-imput">
+          <label for="email">Correo:</label>
+          <input id="email" type="email" name="email" />
+        </div>
+
+        <div class="grupo-imput">
+          <label for="consulta">Su Consulta:</label>
+          <textarea id="consulta" name="Consulta"></textarea>
+        </div>
+
+        <button class="btn bg-secundario text dark" type="submit">
+          Enviar
+        </button>
+      </form>
+    </main>
+
+    <footer>
+      <p>© 2026 pagina de Ramon chaves por Talento Tech</p>
+      <p>Redes y contacto</p>
+      <nav>
+        <ul class="footer-list">
+          <li>
+            <img src="../img/whatsapp.png" alt="logo de whatsapp" />
+          </li>
+          <li><img src="../img/social.png" alt="logo de instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+    <script type="module" src="../js/contacto.js"></script>
+  </body>
+</html>
